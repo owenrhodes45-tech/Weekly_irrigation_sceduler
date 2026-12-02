@@ -1,1 +1,1 @@
-Draft 10.9: centre saved or selected diary date. Existing storage keys unchanged.
+Draft 10.10: Check Diary opens a saved-jobs-only daily preview. Upload index.html to existing hosting location.
