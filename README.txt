@@ -1,1 +1,1 @@
-Draft 10.2: compact entry, separate schedule and settings. Existing local storage keys retained. Export a backup before replacing index.html. Test on iPad.
+Draft 10.3: compact entry layout, prominent irrigation hours with 15-minute controls. Based on 10.2. Existing storage keys and scheduling calculations retained. Back up before updating.
