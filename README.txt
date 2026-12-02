@@ -1,1 +1,1 @@
-Draft 10.4: Live AquaLink table, injector order 3-2-1, whole-minute programming, 15-minute flush starting 45 minutes before irrigation ends. Existing storage keys retained. Upload index.html to your existing GitHub Pages repository.
+Draft 10.5: per-farm timing and global fertilizer display order. Existing storage keys retained. Test on iPad before use.
