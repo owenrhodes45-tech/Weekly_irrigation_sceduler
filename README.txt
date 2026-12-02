@@ -1,1 +1,1 @@
-Draft 10.8: Check Diary shortcut and selected-date centering; Return to Job preserves entry while viewing diary. Existing local storage keys unchanged. Upload index.html to existing site. Back up records before updating.
+Draft 10.9: centre saved or selected diary date. Existing storage keys unchanged.
