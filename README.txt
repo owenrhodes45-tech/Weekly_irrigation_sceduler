@@ -1,3 +1,1 @@
-Draft 10.12: Check Diary opens a saved-jobs-only daily preview. Upload index.html to existing hosting location.
-
-Complete Night: mark all scheduled jobs for the selected diary date completed across all farms.
+Draft 10.13: Rain Delay / Reschedule. Export a backup before updating. Undo is available in the current session until records change.
