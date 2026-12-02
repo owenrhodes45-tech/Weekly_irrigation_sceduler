@@ -1,1 +1,1 @@
-Draft 10.5: per-farm timing and global fertilizer display order. Existing storage keys retained. Test on iPad before use.
+Draft 10.6 — Irrigation Diary. Upload index.html to existing GitHub Pages repository. Existing browser storage keys retained. Legacy jobs have no recorded start time; edit to set it. Overlapping changes are rejected, not automatically shifted. Test on iPad before operational use.
