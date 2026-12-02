@@ -1,3 +1,1 @@
-Draft 10.7 — Irrigation Diary. Upload index.html to existing GitHub Pages repository. Existing browser storage keys retained. Legacy jobs have no recorded start time; edit to set it. Overlapping changes are rejected, not automatically shifted. Test on iPad before operational use.
-
-Diary date headings now include Add / Edit shortcuts.
+Draft 10.8: Check Diary shortcut and selected-date centering; Return to Job preserves entry while viewing diary. Existing local storage keys unchanged. Upload index.html to existing site. Back up records before updating.
