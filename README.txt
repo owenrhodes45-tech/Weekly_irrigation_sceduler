@@ -1,1 +1,1 @@
-Draft 10.3: compact entry layout, prominent irrigation hours with 15-minute controls. Based on 10.2. Existing storage keys and scheduling calculations retained. Back up before updating.
+Draft 10.4: Live AquaLink table, injector order 3-2-1, whole-minute programming, 15-minute flush starting 45 minutes before irrigation ends. Existing storage keys retained. Upload index.html to your existing GitHub Pages repository.
